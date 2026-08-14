@@ -1,4 +1,4 @@
-langchain
-langchain-google-genai
-langchain-core
 streamlit
+langchain
+langchain-core
+langchain-google-genai
